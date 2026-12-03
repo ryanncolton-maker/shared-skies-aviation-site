@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shared Skies Aviation</title>
+  <meta name="description" content="Shared Skies Aviation — Fly Together. Go Further. Oregon, Aurora (KUAO).">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/shared-skies-badge-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,560&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0a2348;
+      --orange: #e08e3a;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: Outfit, "Segoe UI", sans-serif;
+      color: var(--navy);
+      background:
+        radial-gradient(120% 80% at 50% -10%, #cfe8f8 0%, transparent 55%),
+        linear-gradient(180deg, #9ecdf0 0%, #7eb8e8 42%, #e8f4fb 100%);
+      background-attachment: fixed;
+    }
+
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem 1.25rem;
+    }
+
+    .badge {
+      width: min(18rem, 70vw);
+      margin: 0 auto 1.6rem;
+      filter: drop-shadow(0 18px 30px rgba(10, 35, 72, 0.18));
+    }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .eyebrow {
+      margin: 0 0 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 5vw, 3.15rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+    .tagline {
+      margin: 0.85rem 0 0;
+      font-family: Fraunces, Georgia, serif;
+      font-style: italic;
+      font-weight: 560;
+      font-size: clamp(1.25rem, 3vw, 1.85rem);
+      line-height: 1.3;
+    }
+    .tagline::after {
+      content: "";
+      display: block;
+      width: 4.5rem;
+      height: 3px;
+      margin: 1.15rem auto 0;
+      background: var(--orange);
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <div>
+      <picture>
+        <source type="image/webp" srcset="assets/shared-skies-badge-256.webp 256w, assets/shared-skies-badge-512.webp 512w" sizes="(min-width: 800px) 18rem, 70vw">
+        <img class="badge" src="assets/shared-skies-badge-512.png" srcset="assets/shared-skies-badge-256.png 256w, assets/shared-skies-badge-512.png 512w" sizes="(min-width: 800px) 18rem, 70vw" width="512" height="513" alt="Shared Skies Aviation round badge: a single-engine airplane over a snow-capped mountain and Oregon trees, with the words Shared Skies Aviation Oregon.">
+      </picture>
+      <p class="eyebrow">Oregon · Aurora (KUAO)</p>
+      <h1>Shared Skies Aviation</h1>
+      <p class="tagline">Fly Together. Go Further.</p>
+    </div>
+  </main>
+</body>
+</html>
